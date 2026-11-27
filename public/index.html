@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Assistant</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Job Assistant</div>
+  <nav id="tabs">
+    <a href="#overview" data-tab="overview">Overview</a>
+    <a href="#jobs" data-tab="jobs">Jobs</a>
+    <a href="#approvals" data-tab="approvals">Approvals <span class="badge" id="approvals-badge" hidden></span></a>
+    <a href="#applications" data-tab="applications">Applications</a>
+    <a href="#auto-apply" data-tab="auto-apply">Auto-apply</a>
+    <a href="#emails" data-tab="emails">Emails</a>
+    <a href="#resumes" data-tab="resumes">Resumes</a>
+    <a href="#settings" data-tab="settings">Settings</a>
+  </nav>
+  <button id="pause" class="pause"></button>
+</header>
+<div id="banner" class="banner" hidden></div>
+<main id="view"></main>
+<aside id="drawer" class="drawer" hidden>
+  <button class="close" id="drawer-close" aria-label="Close">×</button>
+  <div id="drawer-body"></div>
+</aside>
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
